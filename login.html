@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SIA ESTUDIANTE 2025</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* --- Encabezado con Imágenes Controladas --- */
+        .header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px; 
+            padding: 8px 0;
+        }
+        .header img {
+            height: 45px; 
+            width: auto;
+            display: block;
+        }
+
+        .divider {
+            background-color: #333645;
+            height: 12px;
+            width: 100%;
+            border-bottom: 1px solid black;
+        }
+
+        /* --- Layout Principal --- */
+        .main-layout {
+            display: flex;
+            margin-top: 5px;
+            flex-grow: 1;
+        }
+
+        /* --- Login: Estilo Cuadraditos Separados --- */
+        .sidebar { 
+            width: 240px;
+            padding: 5px; 
+        }
+        
+        .login-grid {
+            display: grid;
+            grid-template-columns: 85px 22px 1fr; 
+            gap: 2px;
+        }
+
+        .login-header {
+            grid-column: span 3;
+            background-color: #8baabf;
+            color: #003366;
+            font-size: 11px;
+            font-weight: bold;
+            text-align: center;
+            padding: 2px;
+            border: 0.5px solid #6c8ea4;
+        }
+
+        .cell-label {
+            background-color: #8baabf;
+            color: #003366;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 4px;
+            text-align: right;
+            border: 0.5px solid #6c8ea4;
+        }
+
+        .cell-dots {
+            background-color: #8baabf;
+            color: #003366;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 4px;
+            text-align: center;
+            border: 0.5px solid #6c8ea4;
+        }
+
+        .cell-input {
+            background-color: white;
+            padding: 0;
+            display: flex;
+        }
+
+        .cell-input input {
+            width: 100%;
+            border: 1px solid #7f9db9;
+            height: 22px;
+            outline: none;
+        }
+
+        .btn-row { padding: 8px 0 0 65px; }
+        .btn-sys {
+            background: #efefef;
+            border: 1px solid #767676;
+            padding: 2px 12px;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        /* --- Barra Estudiante Centrada --- */
+        .status-bar-area {
+            flex-grow: 1;
+        }
+
+        .status-bar {
+            background-color: #a3bed0;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+            color: #333;
+            font-size: 12px;
+            border-bottom: 1px solid #999;
+        }
+        .status-bar img { height: 22px; margin-right: 8px; }
+
+        /* --- Footer Corregido (Alineación Final) --- */
+        .footer {
+            display: flex;
+            align-items: flex-end; 
+            justify-content: space-between;
+            padding: 5px 20px 15px 20px; 
+            background: white;
+            width: 100%;
+        }
+
+        .footer-right {
+            display: flex;
+            align-items: flex-end; 
+            gap: 15px;
+            font-size: 11px;
+            color: #000;
+        }
+
+        .spring-tag {
+            border: 1px solid #777;
+            padding: 1px 5px;
+            display: flex;
+            align-items: center;
+            background: white;
+            height: 24px; 
+        }
+        
+        .spring-tag span {
+            font-size: 10px; 
+            margin-left: 5px; 
+            font-weight: normal; 
+            color: #666;
+        }
+
+        .logo-item { 
+            display: flex; 
+            align-items: flex-end; 
+            gap: 5px; 
+            line-height: 1;
+        }
+
+        .footer img { 
+            height: 22px; 
+            width: auto; 
+            display: block;
+        }
+
+        .logo-item span {
+            font-weight: normal;
+            margin-bottom: 2px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <img src="img/uto.png" alt="FCEFA - UTO"> 
+        <img src="img/estudiante.png" alt="SIA ESTUDIANTE"> 
+        <img src="img/2025.png" alt="2025"> 
+        <img src="img/logo.png" alt="Escudo" style="height: 50px;"> 
+    </header>
+
+    <div class="divider"></div>
+
+    <main class="main-layout">
+        <div class="sidebar" id="menuLateral">
+            <div class="login-grid">
+                <div class="login-header">Ingresar al Sistema</div>
+                
+                <div class="cell-label">Usuario</div>
+                <div class="cell-dots">::</div>
+                <div class="cell-input"><input type="text" id="user"></div>
+
+                <div class="cell-label">Clave (PIN)</div>
+                <div class="cell-dots">::</div>
+                <div class="cell-input"><input type="password" id="pin"></div>
+            </div>
+            <div class="btn-row">
+                <button class="btn-sys" onclick="window.location.href='programacion.html'">Iniciar Sesión</button>
+            </div>
+        </div>
+
+        <div class="status-bar-area">
+            <div class="status-bar">
+                <img src="img/notas.png" alt="">
+                <span>Estudiante</span>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <button class="btn-sys" style="margin-left: 175px;" onclick="toggleMenu()" id="btnT">Ocultar Menú</button>
+
+        <div class="footer-right">
+            <span style="margin-bottom: 4px;">Potenciado por ::</span>
+            
+            <div class="spring-tag">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Spring_Framework_Logo_2018.svg" alt="Spring">
+                <span>SPRING</span>
+            </div>
+
+            <div class="logo-item">
+                <img src="https://tomcat.apache.org/res/images/tomcat.png" alt="Tomcat">
+                <span>TOMCAT</span>
+            </div>
+
+            <div class="logo-item">
+                <img src="https://www.postgresql.org/media/img/about/press/elephant.png" alt="PostgreSQL">
+                <span>PostgreSQL Powered</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function validar() {
+            const u = document.getElementById('user').value;
+            const p = document.getElementById('pin').value;
+            // Credenciales según solicitud
+            if(u === "122730" && p === "13983683") {
+                alert("Acceso exitoso al Sistema SIA.");
+            } else {
+                alert("Datos incorrectos.");
+            }
+        }
+
+        function toggleMenu() {
+            const m = document.getElementById('menuLateral');
+            const b = document.getElementById('btnT');
+            if(m.style.display === "none") {
+                m.style.display = "block";
+                b.innerText = "Ocultar Menú";
+            } else {
+                m.style.display = "none";
+                b.innerText = "Mostrar Menú";
+            }
+        }
+    </script>
+</body>
+</html>

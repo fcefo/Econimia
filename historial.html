@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SIA ESTUDIANTE - FCEFA UTO</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            font-size: 11px;
+            color: #333;
+        }
+
+        /* --- CABECERA --- */
+        .header-imgs {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 8px 0;
+            gap: 40px;
+        }
+        .header-imgs img { height: 45px; display: block; }
+
+        .barra-oscura {
+            background-color: #333645;
+            height: 12px;
+            width: 100%;
+            border-bottom: 1px solid #000;
+        }
+
+        /* --- BARRA DE USUARIO --- */
+        .user-info-bar {
+            background-color: #333645;
+            color: white;
+            font-size: 10px;
+            font-weight: bold;
+            padding: 2px 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 20px;
+        }
+
+        .btn-cerrar {
+            background: linear-gradient(to bottom, #ff6666 0%, #cc0000 100%);
+            border: 1px solid #800000;
+            color: white;
+            font-size: 10px;
+            padding: 1px 6px;
+            text-decoration: none;
+            border-radius: 2px;
+        }
+
+        /* --- LAYOUT --- */
+        .contenedor-principal {
+            display: flex;
+            padding-top: 5px;
+            min-height: 80vh;
+        }
+
+        .sidebar { width: 190px; padding: 0 10px; }
+        
+        .sidebar-titulo {
+            background: linear-gradient(to bottom, #eeeeee 0%, #cccccc 100%);
+            border: 1px solid #999;
+            color: #333;
+            font-size: 11px;
+            padding: 3px;
+            text-align: center;
+            font-weight: bold;
+            box-shadow: inset 0 1px 0 #fff;
+        }
+
+        .menu-item {
+            display: flex;
+            align-items: center;
+            color: #003366;
+            text-decoration: underline;
+            margin: 8px 0;
+            font-size: 11px;
+            cursor: pointer;
+        }
+        .menu-item img { width: 16px; margin-right: 6px; }
+
+        .content { flex-grow: 1; padding: 0 20px; }
+        
+        /* --- ESTILOS TABLAS --- */
+        .titulo-seccion { font-size: 18px; color: #003366; font-weight: bold; margin-bottom: 5px; }
+        
+        table { width: 100%; border-collapse: collapse; margin-bottom: 10px; }
+        
+        .tabla-alumno th { 
+            background-color: #f2f2f2; 
+            border: 0.5px solid #999; 
+            color: #003366; 
+            padding: 2px; 
+            font-size: 10px; 
+        }
+        .tabla-alumno td { 
+            border: 0.5px solid #999; 
+            color: blue; 
+            text-align: center; 
+            padding: 3px; 
+            font-weight: bold; 
+            font-size: 10px; 
+        }
+
+        .tabla-historial th { 
+            background-color: #f2f2f2; 
+            border: 0.5px solid #999; 
+            padding: 2px; 
+            font-size: 10px; 
+            text-align: center;
+        }
+        .tabla-historial td { 
+            border: 0.5px solid #ccc; 
+            padding: 3px; 
+            font-size: 10px; 
+        }
+
+        .centro { text-align: center; }
+        .materia-col { text-align: left; padding-left: 5px; }
+
+        /* --- FOOTER (CORREGIDO) --- */
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: white;
+            border-top: 1px solid #ccc;
+            margin-top: 20px;
+        }
+        
+        .btn-sys {
+            background-color: #efefef;
+            border: 1px solid #767676;
+            padding: 2px 10px;
+            font-size: 11px;
+            cursor: pointer;
+        }
+
+        .footer-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 10px;
+        }
+
+        .tech-tag {
+            display: flex;
+            align-items: center;
+            border: 1px solid #ccc;
+            padding: 2px 6px;
+            background: #fff;
+            gap: 5px;
+            height: 24px;
+        }
+
+        .tech-tag img {
+            height: 14px;
+            width: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-imgs">
+        <img src="img/uto.png"> <img src="img/estudiante.png"> <img src="img/2025.png"> <img src="img/logo.png"> 
+    </header>
+
+    <div class="barra-oscura"></div>
+
+    <div class="user-info-bar">
+        <span>GUADAMA ALVARADO JORGE LUIS [Estudiante]</span>
+        <a href="#" class="btn-cerrar"><span>x</span> Cerrar Sesión</a>
+    </div>
+
+    <div class="contenedor-principal">
+        <div class="sidebar">
+            <div class="sidebar-titulo">PROGRAMACIÓN</div>
+            <a href="notas.html" class="menu-item"><img src="img/separador.png"> Ver Notas 2025</a>
+            <a href="historial.html" class="menu-item"><img src="img/separador.png"> Ver Historial</a>
+            <a href="plan.html" class="menu-item"><img src="img/separador.png"> Plan de Estudios</a>
+        </div>
+
+        <div class="content">
+            <div class="titulo-seccion">Historial Académico Detallado</div>
+            <div style="color: green; font-weight: bold; margin-bottom: 10px; font-size: 11px; cursor: pointer;" onclick="window.location.href='programacion.html'">
+    <span style="border:1px solid green; padding:0 2px;">⬅</span> Volver
+</div>
+
+            <table class="tabla-alumno">
+                <thead>
+                    <tr><th>RU</th><th>NOMBRES</th><th>PLAN VIGENTE</th><th>CARRERA</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>122730</td><td>GUADAMA ALVARADO JORGE LUIS</td><td>Plan 2004</td><td>COMERCIAL</td></tr>
+                </tbody>
+            </table>
+
+            <div style="font-size: 10px; font-weight: bold; margin-bottom: 8px; color: #003366;">IMPRIMIR HISTORIAL ACADEMICO</div>
+
+            <table class="tabla-historial">
+                <thead>
+                    <tr><th colspan="7" style="font-weight: bold;">HISTORIAL ACADEMICO DETALLADO</th></tr>
+                    <tr>
+                        <th width="60">GESTION</th>
+                        <th width="60">SIGLA</th>
+                        <th>MATERIA</th>
+                        <th width="70">NOTA OFICIAL</th>
+                        <th width="80">NOTA GESTION</th>
+                        <th width="70">REVALIDA</th>
+                        <th width="80">TIPO MATERIA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="centro">2024-A</td><td class="centro">A10104</td><td class="materia-col">CONTABILIDAD I</td><td class="centro">51.0</td><td class="centro">23.0</td><td class="centro">51.0</td><td class="centro">R</td></tr>
+                    <tr><td class="centro">2024-A</td><td class="centro">A25105</td><td class="materia-col">DERECHO COMERCIAL</td><td class="centro">68.0</td><td class="centro">68.0</td><td class="centro">0.0</td><td class="centro">R</td></tr>
+                    <tr><td class="centro">2024-A</td><td class="centro">B10102</td><td class="materia-col">ANALISIS MATEMATICO I</td><td class="centro">51.0</td><td class="centro">7.0</td><td class="centro">51.0</td><td class="centro">R</td></tr>
+                    <tr><td class="centro">2024-A</td><td class="centro">B10103</td><td class="materia-col">COMPUTACION</td><td class="centro">51.0</td><td class="centro">45.0</td><td class="centro">51.0</td><td class="centro">R</td></tr>
+                    <tr><td class="centro">2024-A</td><td class="centro">D10101</td><td class="materia-col">ADMINISTRACION I</td><td class="centro">57.0</td><td class="centro">57.0</td><td class="centro">0.0</td><td class="centro">R</td></tr>
+                    <tr><td class="centro">2024-A</td><td class="centro">D15108</td><td class="materia-col">SOCIOLOGIA</td><td class="centro">63.0</td><td class="centro">63.0</td><td class="centro">0.0</td><td class="centro">R</td></tr>
+                    <tr><td class="centro">2024-A</td><td class="centro">E10106</td><td class="materia-col">INTRODUCCION A LA ECONOMIA</td><td class="centro">66.0</td><td class="centro">66.0</td><td class="centro">0.0</td><td class="centro">R</td></tr>
+                    <tr><td class="centro">2024-A</td><td class="centro">E10107</td><td class="materia-col">REALIDAD ECO. SOCIAL DE BOLIVIA</td><td class="centro">54.0</td><td class="centro">54.0</td><td class="centro">0.0</td><td class="centro">R</td></tr>
+                </tbody>
+            </table>
+
+            <div style="font-size: 9px; font-weight: bold; margin-top: 10px; line-height: 1.3;">
+                ***SOLO VALIDO PARA SEGUIMIENTO ACADEMICO***<br>
+                Tipo Materia: R=Requisito(Troncal) O=Optativa(Carreras Intermedias y Menciones)<br>
+                NOTA:Verifique todas sus notas, cualquier anomalia u observacion apersonarse a KARDEX ESTUDIANTIL
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <button class="btn-sys" id="btnT">Ocultar Menú</button>
+        <div class="footer-right">
+            <span>Potenciado por ::</span>
+            <div class="tech-tag">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Spring_Framework_Logo_2018.svg">
+                <span>SPRING</span>
+            </div>
+            <div class="tech-tag">
+                <img src="https://tomcat.apache.org/res/images/tomcat.png">
+                <span>TOMCAT</span>
+            </div>
+            <div class="tech-tag">
+                <img src="https://www.postgresql.org/media/img/about/press/elephant.png">
+                <span>PostgreSQL Powered</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
